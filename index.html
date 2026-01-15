@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProBiz Solutions - Professional Business Website</title>
+    <link rel="stylesheet" href="./src/style.css">
+    <meta name="description" content="Modern business solutions with professional services, custom development, and digital marketing.">
+    <meta property="og:title" content="ProBiz Solutions">
+    <meta property="og:description" content="Transform your business with our expert services">
+  
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">ProBiz</div>
+        <ul class="nav-menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">☰</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Professional Business Solutions</h1>
+            <p>We deliver modern digital solutions that drive growth and transform businesses</p>
+            <button class="cta-btn" onclick="scrollToContact()">Get Started Free</button>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h2>Our Premium Services</h2>
+        <div class="services-grid" id="servicesGrid">
+            <!-- Dynamic services will load here -->
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>Why Choose Us</h2>
+        <div class="about-content">
+            <div>
+                <h3>WordPress-Level Quality</h3>
+                <p>Custom HTML/CSS/JS development that matches enterprise WordPress functionality with better performance and control.</p>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-number" data-target="500">0</span>
+                        <span>Happy Clients</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="1200">0</span>
+                        <span>Projects Done</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="98">0</span>
+                        <span>% Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">🚀</div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <h2>What Clients Say</h2>
+        <div class="testimonial-grid">
+            <!-- Dynamic testimonials -->
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog">
+        <h2>Latest Insights</h2>
+        <div class="blog-grid" id="blogPosts">
+            <!-- Dynamic blog posts -->
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Get In Touch</h2>
+        <form class="contact-form" id="contactForm">
+            <div class="form-group">
+                <input type="text" id="name" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+                <input type="email" id="email" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+                <input type="text" id="subject" placeholder="Subject" required>
+            </div>
+            <div class="form-group">
+                <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="cta-btn" style="width: 100%;">Send Message</button>
+        </form>
+    </section>
+
+    <!-- WordPress-Style Admin Toggle -->
+    <button class="admin-toggle" onclick="toggleAdmin()">⚙️</button>
+
+    <!-- WordPress-Style Admin Panel -->
+    <div class="admin-panel" id="adminPanel">
+        <div class="admin-header">
+            <h3>CMS Dashboard</h3>
+            <button onclick="toggleAdmin()">×</button>
+        </div>
+        <div class="admin-nav">
+            <button data-section="services" class="active">Services</button>
+            <button data-section="blog">Blog</button>
+            <button data-section="seo">SEO</button>
+        </div>
+        
+        <!-- Services Admin -->
+        <div id="services-section" class="admin-section active">
+            <h4>Add Service</h4>
+            <input type="text" id="serviceTitle" placeholder="Service Title">
+            <textarea id="serviceDesc" placeholder="Service Description"></textarea>
+            <button onclick="addService()">Add Service</button>
+        </div>
+
+        <!-- Blog Admin -->
+        <div id="blog-section" class="admin-section">
+            <h4>Add Blog Post</h4>
+            <input type="text" id="blogTitle" placeholder="Blog Title">
+            <textarea id="blogContent" placeholder="Blog Content"></textarea>
+            <button onclick="addBlogPost()">Publish Post</button>
+        </div>
+
+        <!-- SEO Admin -->
+        <div id="seo-section" class="admin-section">
+            <h4>SEO Settings</h4>
+            <input type="text" id="seoTitle" placeholder="Page Title" value="ProBiz Solutions">
+            <input type="text" id="seoDesc" placeholder="Meta Description" value="Modern business solutions...">
+            <button onclick="updateSEO()">Update SEO</button>
+        </div>
+    </div>
+
+   <script src="./src/script.js"></script>
+</body>
+</html>
